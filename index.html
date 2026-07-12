@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Untuk Veronica Ayu Ariyani</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-glow"></div>
+  <div class="petals" aria-hidden="true"></div>
+  <div class="love-confetti" aria-hidden="true"></div>
+
+  <main class="app">
+    <section class="step active opening" data-step="0">
+      <div class="cinema-bars"></div>
+      <p class="eyebrow">13 Juli 2024</p>
+      <h1>Untuk Veronica Ayu Ariyani</h1>
+      <p class="lead">Satu halaman kecil, untuk cerita yang pelan-pelan jadi rumah. Siap baper tipis-tipis?</p>
+      <div class="tiny-joke">Warning : halaman ini mengandung bucin dan receh secukupnya.</div>
+      <button class="primary" data-next>Mulai dramanya</button>
+    </section>
+
+    <section class="step loading" data-step="1">
+      <div class="loading-card">
+        <div class="heart-loader">♡</div>
+        <h2>Loading rasa sayang...</h2>
+        <p class="loading-text">Mengambil memori dari Puncak Bogor, cafe, mall, kolam, dan semua tempat kita pernah bahagia.</p>
+        <div class="progress"><span></span></div>
+        <button class="primary hidden" data-next>Lanjut, sayang</button>
+      </div>
+    </section>
+
+    <section class="step choice" data-step="2">
+      <p class="eyebrow">Pilih satu</p>
+      <h2>Mood kamu hari ini level berapa?</h2>
+      <div class="choice-grid">
+        <button data-choice="manis">Manis mode</button>
+        <button data-choice="lucu">Receh mode</button>
+        <button data-choice="deep">Baper mode</button>
+      </div>
+      <p class="choice-result">Pilih satu. Tenang, semua jawabannya tetap kamu favoritku.</p>
+      <button class="primary" data-next>Lanjut, jangan malu-malu</button>
+    </section>
+
+    <section class="step game" data-step="3">
+      <p class="eyebrow">Mini game</p>
+      <h2>Tangkap 13 hati dulu, baru boleh baper</h2>
+      <p class="score">Hati tertangkap : <span id="score">0</span>/13</p>
+      <p class="game-line">Kalau hatinya kabur, berarti malu dilihat kamu.</p>
+      <div class="game-field" aria-label="Area game tangkap hati"></div>
+      <button class="primary locked" data-next>Buka setelah 13 hati</button>
+    </section>
+
+    <section class="step story" data-step="4">
+      <p class="eyebrow">Awal kenalan</p>
+      <h2>Dari aplikasi, lalu jadi takdir yang terasa sengaja.</h2>
+      <p>Kita mulai dari layar kecil. Chat sederhana. Rasa penasaran. Lalu dua kali date yang cukup buat hati bilang, “kayaknya dia orangnya.”</p>
+      <button class="primary" data-next>Lanjut</button>
+    </section>
+
+    <section class="step timeline" data-step="5">
+      <p class="eyebrow">Flashback</p>
+      <h2>Tempat-tempat yang menyimpan versi bahagia kita</h2>
+      <div class="memory-strip">
+        <article><span>01</span><h3>Puncak Bogor</h3><p>Tempat cerita kita resmi jadi kita.</p></article>
+        <article><span>02</span><h3>Cafe Jababeka</h3><p>Obrolan kecil yang rasanya panjang di hati.</p></article>
+        <article><span>03</span><h3>Pohon Natal Mall Lippo</h3><p>Lampu-lampu cantik, kamu lebih cantik.</p></article>
+        <article><span>04</span><h3>Kolam Renang Go! Wet</h3><p>Tawa basah, hari cerah, memori pecah.</p></article>
+        <article><span>05</span><h3>Kebun Raya Bogor</h3><p>Langkah pelan, rasa makin dalam.</p></article>
+      </div>
+      <button class="primary" data-next>Lanjut</button>
+    </section>
+
+    <section class="step growth" data-step="6">
+      <p class="eyebrow">Perkembangan</p>
+      <h2>Kita tidak langsung sempurna. Kita tumbuh.</h2>
+      <p>Dari saling mengenal, saling menunggu kabar, saling memahami mood, sampai akhirnya sadar : hubungan ini bukan cuma tentang senang, tapi tentang memilih satu sama lain berkali-kali.</p>
+      <button class="primary" data-next>Lanjut</button>
+    </section>
+
+    <section class="step funny" data-step="7">
+      <p class="eyebrow">Momen lucu</p>
+      <h2>Ada banyak alasan buat ketawa, tapi favoritku tetap kamu.</h2>
+      <div class="polaroid-card">
+        <p>Setiap jalan bareng selalu ada aja hal random : salah fokus, ketawa tiba-tiba, bahas hal kecil sampai jadi panjang. Lucunya kita, sederhana tapi nempel.</p>
+      </div>
+      <button class="primary" data-next>Lanjut</button>
+    </section>
+
+    <section class="step romantic" data-step="8">
+      <p class="eyebrow">Deep moment</p>
+      <h2>Sayang, kamu bukan cuma orang yang aku cinta.</h2>
+      <p>Kamu tempat aku ingin pulang setelah hari berat. Kamu tenang yang tidak selalu aku minta, tapi selalu aku syukuri. Kalau dunia terlalu ramai, aku ingin tetap menemukan kamu di tengahnya.</p>
+      <button class="primary" data-next>Lanjut</button>
+    </section>
+
+    <section class="step gallery" data-step="9">
+      <p class="eyebrow">Gallery</p>
+      <h2>Gallery kenangan kita</h2>
+      <div class="gallery-stage">
+        <div class="slideshow">
+          <img id="slide" src="" alt="Foto kenangan Veronica dan Saying" />
+          <div class="empty-gallery">Taruh foto di <code>assets/foto</code> dengan nama <code>1.jpg</code>, <code>2.jpg</code>, sampai <code>8.jpg</code>.</div>
+        </div>
+        <p class="photo-caption" id="photoCaption">Caption foto akan muncul di sini.</p>
+        <div class="gallery-thumbs" id="galleryThumbs" aria-label="Pilih foto kenangan"></div>
+      </div>
+      <div class="slide-controls">
+        <button data-prev>Prev</button>
+        <span id="slideLabel">0 / 0</span>
+        <button data-next-photo>Next</button>
+      </div>
+      <button class="primary" data-next>Lanjut</button>
+    </section>
+
+    <section class="step letter" data-step="10">
+      <p class="eyebrow">Surprise utama</p>
+      <h2>Love letter digital</h2>
+      <button class="seal" data-open-letter>Buka surat</button>
+      <div class="letter-paper">
+        <p>Untuk Veronica Ayu Ariyani,</p>
+        <p>Sejak 13 Juli 2024, ada bagian hidupku yang berubah jadi lebih hangat. Aku tidak tahu semua hal di masa depan, tapi aku tahu satu hal : aku ingin melewatinya dengan kamu.</p>
+        <p>Terima kasih sudah hadir, bertahan, tertawa, marah, manja, dan tetap jadi kamu. Aku sayang kamu, lebih dari yang bisa halaman ini tulis.</p>
+        <p class="signature">— Albert</p>
+      </div>
+      <button class="primary" data-next>Lanjut</button>
+    </section>
+
+    <section class="step ending" data-step="11">
+      <p class="eyebrow">Penutup</p>
+      <h2>Happy anniversary, Veronica.</h2>
+      <p class="lead">Kalau aku harus mengulang semuanya dari awal, aku tetap akan memilih aplikasi itu, dua date itu, Puncak Bogor itu, dan kamu.</p>
+      <div class="closing-line">Karena dari semua kemungkinan, kamu adalah rumah yang paling aku syukuri.</div>
+      <div class="tiny-joke">Sekian drama bucin hari ini. Besok lanjut episode baru.</div>
+      <button class="primary" data-restart>Aku mau replay dramanya</button>
+    </section>
+  </main>
+
+  <div class="music-box">
+    <button class="music-toggle" type="button" data-music-toggle aria-label="Putar lagu">♪</button>
+    <span class="music-status" data-music-status>Lagu bucin ready</span>
+  </div>
+  <audio id="music" src="assets/lagu.mp3" loop preload="none"></audio>
+
+  <nav class="step-nav" aria-label="Navigasi langkah">
+    <span id="stepNow">1</span><span>/12</span>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
